@@ -206,7 +206,7 @@ struct bt_dump_queue {
 #define BT_BTIF_DUMP_DMA		0x08
 #define BT_BTIF_DUMP_ALL		0x0F
 
-#if (LINUX_VERSION_CODE < KERNEL_VERSION(6, 7, 0))
+#if (LINUX_VERSION_CODE < KERNEL_VERSION(6, 6, 0))
 struct sched_param {
 	int sched_priority;
 };
